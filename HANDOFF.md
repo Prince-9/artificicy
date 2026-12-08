@@ -1,6 +1,6 @@
 # Start here: current editing handoff
 
-Updated 8 December 2026. Read this, AGENTS.md, the brand guide and docs/current-project.md before editing. The user's latest request wins over historical recipes.
+Updated 8 December 2026. Read this, AGENTS.md, the brand guide and docs/current-project.md before editing. The user's latest request wins over historical recipes. Latest layout rules below supersede earlier camera and channel-introduction recipes.
 
 The active deliverable is a native After Effects project with eight chapters nested in ARTIFICICY - MASTER. Premiere links to that master, not the old hook. The local AEP, original recordings and voiceover are needed to continue the exact edit; they are not uploaded in this public repository.
 
@@ -11,7 +11,8 @@ Use the supplied bridge in integrations/after-effects only as documented there. 
 - Work directly in AE with scripting/MCP. No Windows UI control.
 - Do not render/export a movie unless asked. Small internal frame checks are separate from a movie export; do not claim continuous playback was verified from stills.
 - Original narration, speed and chapter timing stay unchanged.
-- Presenter corner windows are square. Split layouts put presenter right and graphics left, except the channel introduction, where YouTube is right and presenter left.
+- Presenter corner windows are 264px square, centered vertically at [1708,540]. Use equal 80px outer margins and an 80px gap. Main visual column is x80–1496. Standard split: presenter center [1520,540], size [640,820]; main visual x80–1120. The channel introduction now uses full-screen presenter: the YouTube window is disabled.
+- All elements are now flat 2D. Cameras are disabled, perspective tilts removed. Do not restore older 3D treatments. Main chapter instances fit their active scene's actual visual bounds through expressions; do not size them from nominal card widths alone.
 - Animate changes of layout continuously; no abrupt full-screen-to-corner cut.
 - Screen recordings must show their complete frame, fitted inside the available area: no crop, zoom crop or hidden edges.
 - Show native prompt motion graphics only while editing the prompt. Use real recordings for Send, research, results, source checking and other scheduling operations. The revision prompt and schedule-plan paste are native text, not recording excerpts.

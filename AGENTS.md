@@ -1,6 +1,6 @@
 # Instructions for agents using artificicy
 
-Read `SKILL.md`, `docs/brand.md`, and the references relevant to the requested deliverable. Read the user's existing project and any previous review notes before changing it.
+Read `HANDOFF.md` first, then `SKILL.md`, `docs/brand.md`, and the references relevant to the requested deliverable. Read the user's existing project and any previous review notes before changing it.
 
 ## Priority
 

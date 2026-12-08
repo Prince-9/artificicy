@@ -1,5 +1,9 @@
 # Current project and continuation recipe
 
+## Latest layout override
+
+All eight chapters now use flat 2D elements. Source cameras are disabled and 3D layers flattened. Corner video is 264px square at [1708,540], with equal 80px outside margins and an 80px inter-column gap. Split video is 640×820 centered [1520,540]; graphic column spans x80–1120. Chapter instance expressions measure active scene visual bounds to fit the assigned column. The YouTube introduction window is disabled; 30.12–31.76s stays full-screen presenter. These rules supersede historical settings further below. Local implementation/check files are in work/layout-all; final.json has no expression errors, and native frame checks were reviewed. No movie was exported.
+
 ## Local assets (relative to the editing workspace)
 
 - Canonical AEP: outputs/after-effects/Artificicy_AI_Hook_Editable.aep. Its filename is historical; it now contains the whole video. Do not rename or move it without relinking Premiere.
