@@ -1,6 +1,6 @@
 # Instructions for agents using artificicy
 
-Read `HANDOFF.md` first, then `SKILL.md`, `docs/brand.md`, and the references relevant to the requested deliverable. Read the user's existing project and any previous review notes before changing it.
+Read `HANDOFF.md` and `docs/user-preferences.md` first, then `SKILL.md`, `docs/brand.md`, and the references relevant to the requested deliverable. Current user preferences override historical examples. Record new reusable user corrections in `docs/user-preferences.md` as you work. Read the user's existing project and any previous review notes before changing it.
 
 ## Priority
 
@@ -14,7 +14,7 @@ The user's current brief overrides example defaults. This package provides Artif
 - Preserve user edits. Inspect current layers, IDs, links, active project path and modified content before modifying them.
 - Maintain one canonical AEP path, especially with Dynamic Link. Checkpoints are file copies after a canonical save, not a switch to another active project.
 - Do not claim an MP4 imported as one layer is a fully editable native rebuild. Declare raster assets and font substitutions.
-- Keep text and standard icons flat and clear. Use perspective camera movement where it serves the action. Do not add glossy 3D icon styling by default.
+- Keep text and standard icons flat and clear. Current user direction is fully 2D, without perspective camera movement or glossy 3D icon styling.
 - Brand preference: restrained, minimal, readable, concrete. Show actions and outcomes; avoid extra labels and decorative motion.
 - Original third-party logos keep their original identity/colors when requested. Do not redraw or silently recolor them.
 - Inspect the native/editor output as well as code. A tool success is not visual validation. Report unverified playback/audio/import honestly.

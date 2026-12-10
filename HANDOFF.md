@@ -1,6 +1,6 @@
 # Start here: current editing handoff
 
-Updated 8 December 2026. Read this, AGENTS.md, the brand guide and docs/current-project.md before editing. The user's latest request wins over historical recipes. Latest layout rules below supersede earlier camera and channel-introduction recipes.
+Updated 9 December 2026. Read docs/user-preferences.md, this file, AGENTS.md, the brand guide and docs/current-project.md before editing. The user's latest request wins over historical recipes. The preference document supersedes conflicting rules below, particularly old layout transitions and native revision prompt instructions.
 
 The active deliverable is a native After Effects project with eight chapters nested in ARTIFICICY - MASTER. Premiere links to that master, not the old hook. The local AEP, original recordings and voiceover are needed to continue the exact edit; they are not uploaded in this public repository.
 
