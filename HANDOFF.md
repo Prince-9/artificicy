@@ -31,6 +31,8 @@ Chapter 2 (33.6-46.63): CH2 AGENT OVERLAYS, six scenes, blue panel then white pa
 
 Verified only by still frames (saveFrameToPng at resolution factor 1). No playback review, no audio check and no export were done. Known gaps: bold Space Grotesk name did not apply (text is regular weight); older chapter-2 drawn logo marks are approximations and still need official files; channel nameplate drop shadow missing; background music not added; chapter 4 connect-dialog timing and word-level highlights not re-checked.
 
+Full layer table, intro scene map, layout keys and gaps: docs/final-comp-analysis.md.
+
 ## Working method that the user expects
 
 1. Write the storyboard first (HTML plus headless Chrome PNG, under outputs/after-effects/assets/storyboard), include the presenter position in every frame, send it, and wait for approval. Approved frames stay untouched; regenerate only the frames the user names.
