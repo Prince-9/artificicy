@@ -1,6 +1,10 @@
 # Current project and continuation recipe
 
-## Latest layout override
+## Latest state (11 December 2026)
+
+See HANDOFF.md "Current state" for the layer stack, intro, chapter 2, chapter 3 and chapter 4 opening builds, and the scripting gotchas. The corner presenter is now Frame Size [220,348] at [1730,840]; split is [562,720] at [1520,540] (intro keeps [640,820]). These supersede the layout override below.
+
+## Earlier layout override (superseded where it conflicts)
 
 All eight chapters now use flat 2D elements. Source cameras are disabled and 3D layers flattened. Corner video is 264px square at [1708,540], with equal 80px outside margins and an 80px inter-column gap. Split video is 640×820 centered [1520,540]; graphic column spans x80–1120. Chapter instance expressions measure active scene visual bounds to fit the assigned column. The YouTube introduction window is disabled; 30.12–31.76s stays full-screen presenter. These rules supersede historical settings further below. Local implementation/check files are in work/layout-all; final.json has no expression errors, and native frame checks were reviewed. No movie was exported.
 
