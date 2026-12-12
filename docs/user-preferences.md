@@ -42,3 +42,9 @@ Updated 11 December 2026. These supersede conflicting historical examples. Keep 
 The report preview is one title plus the real report image. Chat headings and screen-recording headings are disabled. Prompt eyebrows/counters were removed but the full instructions remain. Hook send/reply and Drive skeleton were rebuilt natively. Role highlights follow measured narration. User-selected full-screen passages and stable split layouts must remain intact.
 
 For each correction: implement, inspect a representative native frame, verify saved canonical state, and record any new reusable rule here. Do not claim checks that were not performed.
+
+## Added 12 December 2026 (text animations)
+
+- Text animations: always apply the recipe in `AGENTS.md` (left column, black shade not blue, small type, pill on the key word, whip-out exit). The user does not want to repeat these details.
+- After each approval, update `AGENTS.md` and push the docs repo.
+- Bottom-middle placement was chosen for the bot, search and Drive row (bottom black shade rising, even spacing).
