@@ -48,3 +48,11 @@ For each correction: implement, inspect a representative native frame, verify sa
 - Text animations: always apply the recipe in `AGENTS.md` (left column, black shade not blue, small type, pill on the key word, whip-out exit). The user does not want to repeat these details.
 - After each approval, update `AGENTS.md` and push the docs repo.
 - Bottom-middle placement was chosen for the bot, search and Drive row (bottom black shade rising, even spacing).
+
+## Sound design (2026-12-12)
+- Use mostly UI/UX sounds; whooshes must be soft. Avoid heavy hits, booms and risers.
+- SFX must be clearly audible: set levels from measured file peaks (about -9 to -12 dB peak), never a blanket -20 dB cut.
+- In After Effects, keep SFX in the dedicated `SFX - SOUND DESIGN` comp.
+- Music: relaxed hip hop or electronic, instrumental only (no rap vocals over narration), about 115-120 BPM. The user asked for it louder than the first 25 dB-under mix: keep it clearly audible under the voice and ride the volume with the visuals. Keep it in the `BGM - MUSIC` comp.
+- SFX should be soft, not harsh, and match the type of animation (pop, tap, text tick, swipe, chapter swoosh, result chime). Cover every visible animation, not only the big moments.
+- Preferred style (from the user's reference videos, 2026-12-12): sparse SFX. Chapter changes get one signature transition (airy whoosh, two short beeps, bright swish). Do not put pops or ticks on every animation; this replaces the "cover every animation" note above.

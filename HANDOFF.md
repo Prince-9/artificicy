@@ -1,5 +1,7 @@
 # Start here: current editing handoff
 
+Since 13 December 2026 the main project is `f.aep` (kept outside this repository), replacing Artificicy_AI_Hook_Editable.aep wherever it is named below.
+
 Updated 11 December 2026 (final analysis of the master comp: see "Current state" below). Read docs/user-preferences.md, this file, AGENTS.md, the brand guide and docs/current-project.md before editing. The user's latest request wins over historical recipes. The preference document supersedes conflicting rules below, particularly old layout transitions and native revision prompt instructions.
 
 The active deliverable is a native After Effects project with eight chapters nested in ARTIFICICY - MASTER. Premiere links to that master, not the old hook. The local AEP, original recordings and voiceover are needed to continue the exact edit; they are not uploaded in this public repository.
