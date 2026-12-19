@@ -58,3 +58,36 @@ The user's current brief overrides example defaults. This package provides Artif
 | Install / configure | `docs/install.md`, `docs/tools-and-repositories.md` |
 
 Use `recipes/brief-template.md` to record unresolved and approved choices. Use `recipes/review-template.md` for the handoff. Keep the example's 33.6-second duration out of unrelated briefs.
+
+## Skydive Sections 1 and 2 storyboard review
+- The user liked only frame 03, the navy Skydive reveal with the blue-edged presenter split. Preserve that frame exactly. Use it as the visual reference for revisions to the other frames in these sections. Approval of this frame does not approve the full storyboard or authorize an AE build.
+- The user subsequently approved building frame 03 only. Implemented in S03 - Skydive mark; the remaining storyboard frames are unapproved and unchanged.
+
+## Approved Skydive right-side text
+
+- The S05 text overlay uses the approved kinetic recipe mirrored to the right column, with a feathered black shade and rightward exit. The user requested 64.8 px type after a second 20% increase from 54 px. Keep this size and placement for this scene.
+
+
+## Approved reference motion pass, 17 December 2026
+
+The user approved adapting the second reference's title reveals, phrase builds, metric emphasis and connected window handoffs to Skydive. Preserve the current theme, original narration timing, independent master layers and existing icon interactions. Use restrained motion with clear holds; group recording, rounded frame and glass when they move. Do not export a movie during this pass.
+
+## Approved S02 window reveal
+User approved directional window opening with about 50px travel, fixed recording scale, smooth presenter movement, and shorter directional content replacements. Implemented natively in the independent master; no export.
+
+18 December approval: extend the approved S02 directional window reveal and smooth lateral motion across all screen recordings, keeping source timing, recording scale, glass attachments and presenter separation. No movie export requested.
+
+18 December simultaneous-motion approval: overlap presenter travel and graphic/window entrance as one coordinated transition. Use safe reveal geometry rather than sequential waiting. First test limited to opening 15 seconds; later sections await review.
+
+18 December approval extended simultaneous presenter/graphic entrances through the first minute. Keep narration timings and existing later icon actions; do not extend revision past 60 seconds without instruction. No movie export.
+
+18 December motion-skills approval: apply iart-ai animation-principles and motion-art-direction within approved first-minute scope. Premium curve (0.4,0,0.2,1), shared 0.6s presenter/window choreography, no added overshoot; preserve simultaneous entrances, safe geometry, later icon clicks, theme and narration timing. No movie export.
+
+## Three-point storyboard correction
+User requested all three cards remain equal-sized, translucent glass, behind the full-screen presenter, guided by supplied glass-card and behind-presenter references. Highlight 1 by tint rather than scale. Revised visual storyboard only; no AE implementation approval yet.
+
+18 December build approval: three equal-sized translucent glass cards are now approved and built behind the full-screen presenter. Emphasis is blue tint, never scale. Keep digits and rims attached through entrance/exit. Retain the original continuous presenter; use separate foreground alpha occlusion for behind-presenter graphics. No movie export.
+
+## Video 2 Skydive
+
+Read the Video 2 Skydive handoff in HANDOFF.md and the scene-specific preferences in docs/user-preferences.md before revising this project. Preserve the canonical master, narration and approved scenes. Use the latest user reference for each scene. Keep private footage and AEP files outside the public docs repository.

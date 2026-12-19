@@ -56,3 +56,51 @@ For each correction: implement, inspect a representative native frame, verify sa
 - Music: relaxed hip hop or electronic, instrumental only (no rap vocals over narration), about 115-120 BPM. The user asked for it louder than the first 25 dB-under mix: keep it clearly audible under the voice and ride the volume with the visuals. Keep it in the `BGM - MUSIC` comp.
 - SFX should be soft, not harsh, and match the type of animation (pop, tap, text tick, swipe, chapter swoosh, result chime). Cover every visible animation, not only the big moments.
 - Preferred style (from the user's reference videos, 2026-12-12): sparse SFX. Chapter changes get one signature transition (airy whoosh, two short beeps, bright swish). Do not put pops or ticks on every animation; this replaces the "cover every animation" note above.
+
+## Skydive glass background scope
+- Keep the reusable Sculta glass stage available. Apply it only to scenes explicitly requested by the user; do not enable it globally.
+
+## Skydive storyboard review
+
+- Only the navy Skydive reveal (frame 03) was liked in the first Sections 1–2 review. Preserve it exactly and use its restrained navy-and-blue treatment as the reference for revising those sections. Other frames remain unapproved.
+
+- During split-to-corner presenter transitions, move directly toward the corner with a monotonic eased path. Keep glass borders attached to the moving frame and reveal adjacent recordings only once the presenter clears their area.
+
+- When explicitly requested, place kinetic text in the right column and mirror the feathered black shade and exit direction. Keep the presenter full-screen and reserve space for any following right-side overlay.
+
+- For the S06 question, the user requested condensed reference-style typography. Impact is approved for this stacked treatment, with a vertical blue lead-in and white uppercase lines. Keep the usual font rules for other scenes unless asked.
+
+- For the Skydive stacked caption, match the preceding Space Grotesk Bold caption, with white text, a black shadow and a blue fill behind the emphasized word.
+
+- When requesting a visible black shadow behind kinetic captions, use a feathered black shade behind the text as well as the letter shadow, and verify the master frame.
+
+- Ease animation keyframes smoothly throughout, retaining intentional hold cuts and existing scene timing.
+
+- Reveal screen recordings after the moving presenter clears their area to prevent overlap.
+
+- For a continuing icon transition, keep the same icon layer visible above the destination panel throughout the handoff and its interaction.
+- For screen recordings on the glass stage, retain the full source frame with rounded corners, a subtle translucent rim and soft shadow. Keep the presenter clear of the recording.
+
+- Skydive transitions follow the supplied B0ORCHd6VBM reference. Carry presenter position, scale and rounded mask continuously between scene layouts with a quick start and gentle settle. Reveal adjacent content after the presenter clears it. Preserve the established theme and scene timing.
+
+- Approved adapting reference title reveals, phrase-by-phrase builds, stronger metric hierarchy and connected window handoffs to the existing Skydive theme. Preserve narration timing and independent layer structure. No movie export for this revision.
+
+- Approved connected window reveal: recording opens through a directional crop while travelling about 50 px at fixed scale; presenter and recording use smooth starts and stops. Keep subsequent shots inside the same window with shorter directional reveals rather than repeated fade-ins. Preserve rounded corners, glass and narration timing.
+- Apply the approved smooth fixed-scale window reveal consistently to all actual screen recordings. Move attached glass/rim/shadow with the recording, preserve audio and clip timing, and keep clear of presenter. Preserve purpose-built icon/app animations.
+- Presenter layout movement and incoming graphics should overlap in time like the reference. Avoid a move-then-reveal pause; coordinate crop growth with presenter clearance rather than delaying all graphics until the presenter settles. Current test scope is opening 15 seconds only.
+- Simultaneous presenter and graphics movement is now approved through the first minute. Preserve the existing narration and scene timing; avoid detached glass outlines during layout changes.
+
+- User approved using iart-ai animation-principles and motion-art-direction. Current first-minute motion language: Premium cubic-bezier(0.4,0,0.2,1), 0.6s layout moves, no added overshoot, coordinated presenter/window/mask motion, restrained supporting animation and readable holds. Preserve user-directed simultaneous action over generic sequential reveals.
+
+- Three-point cards: presenter remains full screen in foreground with cards composited behind him. All three glass cards keep identical dimensions, including the highlighted card; emphasis comes from tint/contrast, not enlargement. Prefer translucent glass with subtle blue/purple edges, rather than opaque panels or heavy neon glow. The user approved and requested the AE build; implemented in S10.
+
+
+- S10 three-card entrance uses soft black shadows arriving just ahead of the glass. Keep all three cards neutral and equal-sized throughout. No first-card blue highlight.
+
+- Storyboard every requested passage in context. Inspect the immediately preceding animation and design an explicit visual handoff into the first shot, then connect each subsequent phrase through shared elements and simultaneous presenter/graphics motion. Show transition timing and preserve established theme. Three glass cards use soft black shadows before entrance and remain neutral without first-card highlighting.
+
+## Video 2 scene-specific preferences
+
+- Follow the latest scene reference and explicit corrections. Glass treatment was requested for the shared-usage logos. Standalone logos have no surrounding boxes or names. Keep this exception scoped to that scene.
+- For full-screen B-roll, hide the presenter for the requested interval and match the supplied framing. For split scenes, keep the presenter small and the visual large.
+- Creative workspace reference: sharp, undistorted dark editing UI with a coral SUMMIT mountain poster, visible layers and adjustment sliders. Animate the cursor to the slider and move the canvas result in sync.
